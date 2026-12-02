@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>낱말냥 — 매일 한 문제, 한글 낱말 맞추기 퍼즐</title>
-<meta name="description" content="매일 한 문제씩 모두에게 같은 낱말이 나와요. 자모 다섯 칸을 채워 여섯 번 안에 맞히고, 맞힌 낱말은 고양이 책방의 책이 돼요.">
+<title>낱말냥 — 한글 낱말 맞추기 퍼즐 게임 · 매일 한 문제</title>
+<meta name="description" content="매일 한 문제 한글 낱말 맞추기 퍼즐 게임. 자모 칸을 채워 낱말을 맞히면 뜻과 예문이 나오고, 맞힌 낱말은 고양이 책방의 책이 돼요. 23개 챕터 690개 스테이지, 연상 힌트, 친구방·도전방. 가입 없이 무료로 시작(광고·인앱 구매 있음). Android·iPhone.">
 <link rel="canonical" href="https://natmalnyang.soarus.dev/">
 <!-- 네이버 사이트 소유확인 태그 자리 (값은 서치어드바이저에서 받아 온다)
 <meta name="naver-site-verification" content="여기에-값">
 -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="낱말냥">
-<meta property="og:title" content="낱말냥 — 매일 한 문제, 한글 낱말 맞추기 퍼즐">
-<meta property="og:description" content="자모 다섯 칸을 채워 오늘의 낱말을 맞혀요. 맞힌 낱말은 고양이 책방의 책이 돼요.">
+<meta property="og:title" content="낱말냥 — 한글 낱말 맞추기 퍼즐 게임 · 매일 한 문제">
+<meta property="og:description" content="자모 칸을 채워 낱말을 맞히면 뜻과 예문이 나오고, 맞힌 낱말은 고양이 책방의 책이 돼요. 친구와 같은 낱말로 겨룰 수도 있어요.">
 <meta property="og:url" content="https://natmalnyang.soarus.dev/">
 <meta property="og:image" content="https://natmalnyang.soarus.dev/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icon-192.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"낱말냥","alternateName":"Natmalnyang","operatingSystem":"Android, iOS","applicationCategory":"GameApplication","inLanguage":"ko","description":"매일 한 문제 한글 낱말 맞추기 퍼즐 게임. 23개 챕터 690개 스테이지, 연상 힌트, 친구방·도전방.","url":"https://natmalnyang.soarus.dev/","image":"https://natmalnyang.soarus.dev/assets/icon-192.png","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"솔러스(soarus)","email":"soaruskr@gmail.com"},"sameAs":["https://play.google.com/store/apps/details?id=kr.soarus.natmalnyang","https://apps.apple.com/kr/app/id6834243531"]}</script>
 <style>
 :root{--ink:#1C1F24;--dim:#6a6f76;--bg:#F6F5F1;--card:#fff;--line:#e4e1d9;--accent:#2F3A4A}
 *{box-sizing:border-box}
@@ -47,6 +48,17 @@ ul.links li{margin:4px 0}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-size:13px;color:var(--dim)}
 footer a{color:var(--dim)}
 @media (max-width:420px){.shots figure{flex:0 0 62%}}
+</style>
+<style id="ko-extra">
+.meta{font-size:12px;color:var(--dim);margin:10px 0 0}
+.langhint{display:none;max-width:720px;margin:6px auto 0;padding:8px 16px;font-size:14px;background:#fff7d6}
+.langhint a{font-weight:600;text-decoration:none}
+ul.log{list-style:none;padding:0;margin:0}
+ul.log li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+ul.log b{font-variant-numeric:tabular-nums}
+details.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:10px 0;font-size:15px}
+details.q summary{cursor:pointer;font-weight:600}
+details.q p{margin:6px 0 0;color:#3b4047}
 </style>
 <!--i18n-head--><link rel="alternate" hreflang="ko" href="https://natmalnyang.soarus.dev/">
 <link rel="alternate" hreflang="ja" href="https://natmalnyang.soarus.dev/ja/">
@@ -84,18 +96,20 @@ footer a{color:var(--dim)}
 <body>
 <!--i18n-body--><nav class="langbar" aria-label="Language"><details><summary>🌐 한국어 ▾</summary><ul><li><a data-l="ko" lang="ko" href="/" class=cur>한국어</a></li><li><a data-l="ja" lang="ja" href="/ja/">日本語</a></li><li><a data-l="en" lang="en" href="/en/">English</a></li><li><a data-l="es" lang="es" href="/es/">Español</a></li><li><a data-l="pt" lang="pt" href="/pt/">Português</a></li><li><a data-l="fr" lang="fr" href="/fr/">Français</a></li><li><a data-l="it" lang="it" href="/it/">Italiano</a></li><li><a data-l="nl" lang="nl" href="/nl/">Nederlands</a></li><li><a data-l="ca" lang="ca" href="/ca/">Català</a></li><li><a data-l="id" lang="id" href="/id/">Bahasa Indonesia</a></li><li><a data-l="ms" lang="ms" href="/ms/">Bahasa Melayu</a></li><li><a data-l="de" lang="de" href="/de/">Deutsch</a></li><li><a data-l="sv" lang="sv" href="/sv/">Svenska</a></li><li><a data-l="no" lang="no" href="/no/">Norsk</a></li><li><a data-l="da" lang="da" href="/da/">Dansk</a></li><li><a data-l="fi" lang="fi" href="/fi/">Suomi</a></li><li><a data-l="is" lang="is" href="/is/">Íslenska</a></li><li><a data-l="pl" lang="pl" href="/pl/">Polski</a></li><li><a data-l="cs" lang="cs" href="/cs/">Čeština</a></li><li><a data-l="hu" lang="hu" href="/hu/">Magyar</a></li><li><a data-l="ro" lang="ro" href="/ro/">Română</a></li><li><a data-l="tr" lang="tr" href="/tr/">Türkçe</a></li><li><a data-l="hr" lang="hr" href="/hr/">Hrvatski</a></li><li><a data-l="et" lang="et" href="/et/">Eesti</a></li><li><a data-l="sq" lang="sq" href="/sq/">Shqip</a></li><li><a data-l="ru" lang="ru" href="/ru/">Русский</a></li><li><a data-l="uk" lang="uk" href="/uk/">Українська</a></li><li><a data-l="bg" lang="bg" href="/bg/">Български</a></li><li><a data-l="mk" lang="mk" href="/mk/">Македонски</a></li><li><a data-l="el" lang="el" href="/el/">Ελληνικά</a></li></ul></details></nav>
 <div class="langnote" id="langnote">🌐 <a data-l="ko" href="/">한국어 (Korean)</a></div>
-<script>try{var c=localStorage.getItem("natmal_lang");if(!c){var ok=["ja", "en", "es", "pt", "fr", "it", "nl", "ca", "id", "ms", "de", "sv", "no", "da", "fi", "is", "pl", "cs", "hu", "ro", "tr", "hr", "et", "sq", "ru", "uk", "bg", "mk", "el"];var ls=navigator.languages||[navigator.language||""];for(var i=0;i<ls.length;i++){var p=(ls[i]||"").toLowerCase().split("-")[0];if(p=="nb"||p=="nn")p="no";if(p=="ko")break;if(ok.indexOf(p)>=0){sessionStorage.setItem("natmal_auto","1");location.replace("/"+p+"/");break}}}}catch(e){}</script><!--/i18n-body-->
+<div class="langhint" id="langhint"></div>
+<script>try{var own={"ja": "日本語", "en": "English", "es": "Español", "pt": "Português", "fr": "Français", "it": "Italiano", "nl": "Nederlands", "ca": "Català", "id": "Bahasa Indonesia", "ms": "Bahasa Melayu", "de": "Deutsch", "sv": "Svenska", "no": "Norsk", "da": "Dansk", "fi": "Suomi", "is": "Íslenska", "pl": "Polski", "cs": "Čeština", "hu": "Magyar", "ro": "Română", "tr": "Türkçe", "hr": "Hrvatski", "et": "Eesti", "sq": "Shqip", "ru": "Русский", "uk": "Українська", "bg": "Български", "mk": "Македонски", "el": "Ελληνικά"};var c=localStorage.getItem("natmal_lang");var ls=c?[c]:(navigator.languages||[navigator.language||""]);for(var i=0;i<ls.length;i++){var p=(ls[i]||"").toLowerCase().split("-")[0];if(p=="nb"||p=="nn")p="no";if(p=="ko")break;if(own[p]){var d=document.getElementById("langhint");var a=document.createElement("a");a.href="/"+p+"/";a.setAttribute("data-l",p);a.lang=p;a.textContent="🌐 "+own[p]+" →";d.appendChild(a);d.style.display="block";break}}}catch(e){}</script><!--/i18n-body-->
 <div class="wrap">
 
 <header class="hero">
   <img class="icon" src="assets/icon-192.png" alt="낱말냥 앱 아이콘">
   <h1>낱말냥</h1>
-  <p class="tag">매일 한 문제, 한글 낱말 맞추기 퍼즐</p>
-  <p class="sub">자모 다섯 칸을 채워 오늘의 낱말을 맞혀요. 맞힌 낱말은 고양이 책방의 책이 돼요.</p>
+  <p class="tag">매일 한 문제, 한글 낱말 맞추기 퍼즐 게임</p>
+  <p class="sub">자모 칸을 채워 낱말을 맞히면 뜻과 예문이 나오고, 맞힌 낱말은 고양이 책방의 책이 돼요. 친구와 같은 낱말로 겨룰 수도 있어요.</p>
   <div class="badges">
     <a class="badge" href="https://play.google.com/store/apps/details?id=kr.soarus.natmalnyang">Google Play에서 받기</a>
     <a class="badge alt" href="https://apps.apple.com/kr/app/id6834243531">App Store에서 받기</a>
   </div>
+  <p class="meta">무료 · 광고와 인앱 구매가 있어요 · Android · iPhone</p>
 </header>
 
 <div class="shots">
@@ -112,13 +126,50 @@ footer a{color:var(--dim)}
   <p>모두가 같은 낱말을 풀어요. 자모 다섯 칸을 여섯 번 안에 채워 보세요. 초록은 자리까지 맞음, 노랑은 자리가 다름이에요. 가입도 로그인도 없어요.</p>
 </div>
 <div class="card">
-  <h3>스테이지를 고양이와 함께</h3>
-  <p>챕터 지도를 따라 한 칸씩 열어요. 네 칸에서 다섯, 여섯 칸으로 늘어나고 챕터 끝에는 보스 낱말이 기다려요.</p>
+  <h3>23개 챕터, 690개 스테이지</h3>
+  <p>고양이와 챕터 지도를 따라 한 칸씩 열어요. 네 칸에서 여덟 칸까지 늘어나고, 챕터 끝에는 보스 낱말이 기다려요.</p>
+</div>
+<div class="card">
+  <h3>막히면 연상 힌트</h3>
+  <p>막힐 때 정답과 이어지는 낱말을 보여 줘요.</p>
 </div>
 <div class="card">
   <h3>맞힌 낱말은 책이 돼요</h3>
-  <p>맞힌 낱말마다 책 한 권이 책장에 꽂혀요. 책을 누르면 뜻과 예문을 다시 볼 수 있어요. 모은 생선으로 책방도 꾸며요.</p>
+  <p>맞힌 낱말마다 책 한 권이 책장에 꽂히고, 누르면 뜻과 예문을 다시 볼 수 있어요. 모은 생선으로 책방을 꾸미고, 고양이 털색을 바꾸고, 방 사진을 친구에게 보내요.</p>
 </div>
+
+<h2>친구와 함께</h2>
+<div class="card">
+  <h3>링크 하나로 친구</h3>
+  <p>내 링크를 카카오톡이나 메시지로 보내면, 받은 사람이 링크를 열면 바로 친구가 돼요.</p>
+</div>
+<div class="card">
+  <h3>이번 주 친구방</h3>
+  <p>이번 주에는 친구들과 같은 낱말로 겨뤄요.</p>
+</div>
+<div class="card">
+  <h3>도전방</h3>
+  <p>기간과 판 수를 정해 방을 열면 며칠 동안 함께 도전할 수 있어요.</p>
+</div>
+
+<h2>30개 언어로</h2>
+<div class="card">
+  <p>한국어 말고도 영어·일본어·스페인어·독일어·프랑스어 등 29개 언어로, 그 언어의 낱말로 풀 수 있어요. 언어 목록은 맨 위 🌐 단추에 있어요.</p>
+</div>
+
+<h2>새 소식</h2>
+<ul class="log">
+  <!-- 1.0.8 공개 뒤에 켠다(그 전에는 주석으로 둔다):
+  <li><b>1.0.8</b><span>챕터 지도가 한 장으로 길게 이어져요. 오래 쉬면 안부 알림을 받을 수 있어요(설정에서 끄고 켜요).</span></li>
+  -->
+  <li><b>1.0.6</b><span>친구 · 이번 주 친구방 · 도전방 · 초대 링크 (2026-12-01)</span></li>
+  <li><b>1.0.5</b><span>연상 힌트 · 책방 꾸미기 · 고양이 털색 · 방 사진 공유</span></li>
+</ul>
+
+<h2>자주 묻는 것</h2>
+<details class="q" open><summary>가입해야 하나요?</summary><p>아니요. 앱을 받으면 바로 시작해요.</p></details>
+<details class="q"><summary>하루에 몇 문제 풀 수 있나요?</summary><p>오늘의 낱말은 하루 한 문제예요. 스테이지는 하트가 있는 동안 이어서 풀 수 있어요.</p></details>
+<details class="q"><summary>한국어를 모르는 사람도 할 수 있나요?</summary><p>네. 29개 언어로 그 언어의 낱말 퍼즐을 풀 수 있어요.</p></details>
 
 <h2>도움이 필요하신가요</h2>
 <div class="card">
