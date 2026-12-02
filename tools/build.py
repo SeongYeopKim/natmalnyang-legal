@@ -96,10 +96,13 @@ def inject_ko():
         s = re.sub(r'<!--i18n-body-->.*?<!--/i18n-body-->\n?', '', s, flags=re.S)
         s = s.replace('</head>', f'<!--i18n-head-->{hreflang(page)}\n{BAR_CSS}<!--/i18n-head-->\n</head>', 1)
         extra = langbar('ko', page)
-        if page == 'index':   # 한국어 소개(/)만 브라우저 언어로 이동
-            extra += ('\n<script>try{var c=localStorage.getItem("natmal_lang");if(!c){var ok=%s;var ls=navigator.languages||[navigator.language||""];'
+        if page == 'index':   # 한국어 소개(/): 자동 이동은 하지 않는다(검색 로봇이 영어로 렌더링하면 한국어 첫 화면을 못 읽음 · 12-02). 브라우저 언어가 다르면 그 언어로 가는 띠만 보인다.
+            own = {l: OWN[l] for l in ORDER[1:]}
+            extra += ('\n<div class="langhint" id="langhint"></div>'
+                      '\n<script>try{var own=%s;var c=localStorage.getItem("natmal_lang");var ls=c?[c]:(navigator.languages||[navigator.language||""]);'
                       'for(var i=0;i<ls.length;i++){var p=(ls[i]||"").toLowerCase().split("-")[0];if(p=="nb"||p=="nn")p="no";'
-                      'if(p=="ko")break;if(ok.indexOf(p)>=0){sessionStorage.setItem("natmal_auto","1");location.replace("/"+p+"/");break}}}}catch(e){}</script>') % json.dumps(ORDER[1:])
+                      'if(p=="ko")break;if(own[p]){var d=document.getElementById("langhint");var a=document.createElement("a");a.href="/"+p+"/";a.setAttribute("data-l",p);a.lang=p;'
+                      'a.textContent="🌐 "+own[p]+" →";d.appendChild(a);d.style.display="block";break}}}catch(e){}</script>') % json.dumps(own, ensure_ascii=False)
         s = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + f'\n<!--i18n-body-->{extra}<!--/i18n-body-->', s, count=1)
         s = re.sub(r'<!--i18n-js-->.*?<!--/i18n-js-->\n?', '', s, flags=re.S)
         s = s.replace('</body>', '<!--i18n-js-->' + BAR_JS + '<!--/i18n-js-->\n</body>', 1)
@@ -118,6 +121,6 @@ def main():
     for old, new in (('privacy-en', 'privacy'), ('terms-en', 'terms')):
         (R/f'{old}.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="{SITE}/en/{new}"><meta http-equiv="refresh" content="0; url=/en/{new}"></head><body><a href="/en/{new}">/en/{new}</a></body></html>\n')
     lastmod = {'index': '2026-11-21', 'privacy': '2026-11-21', 'terms': '2026-11-21', 'license': '2026-11-21'}
-    urls = ''.join(f'  <url>\n    <loc>{url(l,p)}</loc>\n    <lastmod>{lastmod[p]}</lastmod>\n    <priority>{1.0 if p=="index" else 0.5}</priority>\n  </url>\n' for l in ORDER for p in PAGES if not (l in NOLEGAL and p != 'index'))
+    urls = ''.join(f'  <url>\n    <loc>{url(l,p)}</loc>\n    <lastmod>{"2026-12-02" if (l,p)==("ko","index") else lastmod[p]}</lastmod>\n    <priority>{1.0 if p=="index" else 0.5}</priority>\n  </url>\n' for l in ORDER for p in PAGES if not (l in NOLEGAL and p != 'index'))
     (R/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
 main()
