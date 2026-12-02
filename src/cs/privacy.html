@@ -1,6 +1,6 @@
 <title>Zásady ochrany osobních údajů aplikace Natmalnyang</title>
 <h1>Zásady ochrany osobních údajů aplikace Natmalnyang</h1>
-<p class="m">Datum účinnosti: 1. prosince 2026 <span>(předchozí verze: 28. listopadu 2026 — tato verze doplňuje, že záznam o prvním spuštění ve statistikách používání se využívá také k počítání instalací z našich vlastních reklam. Nesbírají se žádné další informace)</span><br><span>Aplikace nyní stejným způsobem přijímá také texty v aplikaci. Přijímané informace se nezvyšují.</span></p>
+<p class="m">Datum účinnosti: ○. prosince 2026 <span>(předchozí verze: 1. prosince 2026 — tato verze doplňuje, že od těch, kdo zapnou funkci „Připomenutí po pauze“, přijímáme <b>token oznámení</b> a <b>datum posledního otevření aplikace</b>. Pokud ji nezapnete, nepřijímají se žádné další informace)</span><br><span>Aplikace nyní stejným způsobem přijímá také texty v aplikaci. Přijímané informace se nezvyšují.</span></p>
 <p class="m"><b>Překlad.</b> Tento český text je překladem korejských zásad, které jsou originálem. Pokud se oba texty liší, platí korejský text.</p>
 <p>soarus („Provozovatel“) provozuje aplikaci Natmalnyang („Služba“) a dodržuje zákon o ochraně osobních údajů Korejské republiky (Personal Information Protection Act of the Republic of Korea). Tyto zásady vysvětlují, jaké informace Služba zpracovává a proč.</p>
 
@@ -11,7 +11,8 @@
 <li>Sledujeme <b>statistiky používání</b> o tom, jak se aplikace používá, shromažďované bez vašeho jména (oddíl 2). Nemůžeme poznat, kdo aplikaci použil, a slova, která ve hře zadáte, se nikdy neodesílají. Tuto funkci můžete vypnout v Nastavení. V EHP, ve Spojeném království a ve Švýcarsku jsou statistiky používání vypnuty, dokud je nezapnete.</li>
 <li>Pokud z aplikace odešlete <b>hlášení</b> (tlačítko „Vidím něco divného“ nebo „Nahlásit chybu“ v Nastavení), text, který napíšete, putuje na server Provozovatele (oddíl 2). Spolu s ním se používá <b>jedno náhodné číslo</b> identifikující zařízení, abychom vám mohli odpovědět. Ani zde se neshromažďuje jméno, e-mailová adresa ani telefonní číslo.</li>
 <li><b>Funkce „Přátelé“ je vypnutá, dokud ji sami nezapnete.</b> Po zapnutí se na serveru Provozovatele ukládají informace, jako jsou vaši přátelé, jméno, které přátelé vidí (přezdívka), uspořádání vašeho knihkupectví a záznamy z místností přátel (oddíl 2). Přátelé se navazují <b>pouze pozvánkovým odkazem (6znakový kód) nebo odkazem do výzvové místnosti</b>. Aplikace nečte vaše kontakty ani adresář a nezadáváte žádný volný text (jméno vybíráte ze seznamu, který aplikace nabízí). Při ukončení používání funkce se informace smažou (oddíl 5).</li>
-<li>Jedinou společností, která informace přijímá, je Google — pro reklamy (AdMob), statistiky používání (Firebase Analytics), doručování dat slov a textů v aplikaci (Firebase Hosting) a servery Google (Firebase), které uchovávají hlášení z aplikace a informace funkce Přátelé (oddíly 2 a 4).</li>
+<li><b>Oznámení</b> jsou dvojího druhu. Připomenutí dnešní výzvy a série, která zapnete volbou „Dostávat oznámení“, se plánují <b>pouze uvnitř telefonu</b> a na server se nic neodesílá. Pokud níže <b>zapnete</b> „Připomenutí po pauze“, ukládá se na serveru <b>token oznámení</b> tohoto telefonu a <b>datum posledního otevření aplikace</b>, aby vám server Provozovatele mohl poslat oznámení (oddíl 2). Zapnout ji mohou pouze uživatelé ve věku 14 let a starší a po vypnutí se vše okamžitě smaže (oddíl 5).</li>
+<li>Společnost, která informace přijímá, je Google — pro reklamy (AdMob), statistiky používání (Firebase Analytics), doručování dat slov a textů v aplikaci (Firebase Hosting), servery Google (Firebase), které uchovávají hlášení z aplikace, informace funkce Přátelé a informace funkce „Připomenutí po pauze“, a doručování oznámení (Firebase Cloud Messaging) (oddíly 2 a 4). Oznámení pro iPhone však procházejí oznamovací službou Apple (oddíl 4).</li>
 </ul>
 
 <h2>2. Zpracovávané informace a účely</h2>
@@ -30,7 +31,8 @@
 <tr><td>Když vás přítel navštíví</td><td>Vaše <b>uspořádání knihkupectví</b> (čísla předmětů a pozice) a vámi zvolené <b>číslo kočky</b></td><td>Aby vás přítel mohl navštívit a vidět vaše knihkupectví</td><td>Smazáno ihned po vypnutí tohoto přepínače nebo ukončení používání Přátel</td></tr>
 <tr><td>Při odeslání docházkového pozdravu nebo převzetí odměny</td><td>Odesílatel, příjemce a datum (korejský čas); odměna k převzetí (počet rybek, druh a počet lístků nápovědy, důvod, zda byla převzata)</td><td>Aby přítel, který pozdrav přijímá, dostal rybky, přičemž server počítá jeden pozdrav denně a limit, a aby se každá odměna udělila jen jednou</td><td>Pozdravy: 30 dnů · odměny: 30 dnů po převzetí (5 týdnů, pokud nebyly převzaty)</td></tr>
 <tr><td>Když nahlásíte jméno nebo výzdobu místnosti jiné osoby</td><td>Nahlašující zařízení, <b>veřejné ID</b> cíle (číslo vytvořené serverem, které nelze zpětně dohledat), důvod (jméno, výzdoba, obtěžování) a jméno a uspořádání v daném okamžiku</td><td>K identifikaci nevhodných jmen nebo výzdob</td><td>90 dnů po vyřízení</td></tr>
-<tr><td>Při spuštění aplikace a zjišťování nejnovější verze aplikace a nových dat slov a textů v aplikaci (automaticky)</td><td>Vaše internetová adresa (IP) a čas požadavku se dostanou na server Google (Firebase Hosting), protože to připojení vyžaduje. Neodesílá se žádný identifikátor zařízení, záznamy ani zadaná slova. Provozovatel tento přístupový záznam samostatně neuchovává</td><td>Upozornit vás, když starou verzi aplikace již nelze používat, a přijímat opravy seznamů slov, významů a textů v aplikaci bez aktualizace aplikace</td><td>Provozovatel neuchovává</td></tr>
+<tr><td>Když zapnete „Připomenutí po pauze“ (Nastavení → Oznámení; pouze uživatelé ve věku 14 let a starší)</td><td><b>Token oznámení</b> (náhodná hodnota vytvořená společností Google nebo Apple, aby aplikace mohla posílat oznámení do tohoto telefonu), <b>náhodné číslo</b> identifikující zařízení (stejné, jaké používají hlášení a Přátelé; není spojeno s vaším jménem ani telefonním číslem), typ telefonu (Android/iPhone), jazyk aplikace, číslo verze aplikace, váš <b>rozdíl od standardního času</b> (aby se nic neposílalo mezi 21:00 a 8:00; nejde o polohu), <b>datum posledního otevření aplikace</b> a datum posledního odeslaného oznámení (pouze data)</td><td>Poslat oznámení, například o dnešní výzvě, tomu, kdo aplikaci delší dobu neotevřel, a neposílat více než jedno za den ani v noci</td><td>Po vypnutí se okamžitě smaže · automaticky se smaže, pokud aplikaci neotevřete 60 dní · smaže se, pokud telefon přestane token používat</td></tr>
+<tr><td>Při spuštění aplikace a zjišťování nejnovější verze aplikace a nových dat slov a textů v aplikaci (automaticky)</td><td>Vaše internetová adresa (IP) a čas požadavku se dostanou na server Google (Firebase Hosting), protože to připojení vyžaduje. Neodesílá se žádný identifikátor zařízení, záznamy ani zadaná slova. Provozovatel tento přístupový záznam samostatně neuchovává</td><td>Upozornit vás, když starou verzi aplikace již nelze používat, a přijímat opravy seznamů slov a významů bez aktualizace aplikace</td><td>Provozovatel neuchovává</td></tr>
 </table>
 <p><b>Reklamy nejsou personalizované.</b> V systémech Android i iOS aplikace žádá pouze nepersonalizované reklamy. V systému iOS se nezobrazuje výzva k povolení sledování aplikací (ATT).</p>
 <p>V Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku aplikace nejprve zobrazí souhlasové sdělení Google, než je vyžádána jakákoli reklama (oddíl 12).</p>
@@ -47,7 +49,9 @@
 <tr><td>Google LLC (AdMob)</td><td>Spojené státy a další</td><td>Informace o reklamách z oddílu 2</td><td>Při zobrazení reklamy</td><td>Zásady společnosti Google</td></tr>
 <tr><td>Google LLC (Firebase Analytics)</td><td>Spojené státy a další</td><td>Statistiky používání z oddílu 2</td><td>Během používání aplikace, přes šifrované připojení</td><td>14 měsíců</td></tr>
 <tr><td>GitHub, Inc. (hosting této stránky)</td><td>Spojené státy</td><td>Přístupové záznamy, například IP adresa</td><td>Při otevření této stránky</td><td>Zásady společnosti GitHub</td></tr>
-<tr><td>Google LLC (Firebase Authentication · Cloud Firestore · Cloud Functions)</td><td>Spojené státy a další</td><td>Informace o hlášeních z aplikace a informace funkce Přátelé z oddílu 2</td><td>Při odeslání hlášení, kontrole odpovědi nebo používání funkce Přátelé, přes šifrované připojení</td><td>1 rok po vyřízení (hlášení) · doby z oddílu 2 (Přátelé)</td></tr>
+<tr><td>Google LLC (Firebase Authentication · Cloud Firestore · Cloud Functions)</td><td>Spojené státy a další</td><td>Informace o hlášeních z aplikace, informace funkce Přátelé a informace funkce „Připomenutí po pauze“ z oddílu 2</td><td>Při odeslání hlášení, kontrole odpovědi, používání funkce Přátelé, zapnutí funkce „Připomenutí po pauze“ nebo otevření aplikace, přes šifrované připojení</td><td>1 rok po vyřízení (hlášení) · doby z oddílu 2 (Přátelé, „Připomenutí po pauze“)</td></tr>
+<tr><td>Google LLC (Firebase Cloud Messaging)</td><td>Spojené státy a další</td><td>Token oznámení, název a text oznámení</td><td>Když Provozovatel odešle připomenutí po pauze, přes šifrované připojení</td><td>Zásady společnosti Google</td></tr>
+<tr><td>Apple Inc. (Apple Push Notification service) — pouze iPhone</td><td>Spojené státy a další</td><td>Token oznámení, název a text oznámení</td><td>Když Google předá oznámení do iPhonu</td><td>Zásady společnosti Apple</td></tr>
 <tr><td>Google LLC (Firebase Hosting)</td><td>Spojené státy a další</td><td>IP adresa připojení</td><td>Při spuštění aplikace a zjišťování nejnovější verze nebo nových dat slov a textů v aplikaci či jejich stahování, přes šifrované připojení</td><td>Provozovatel neuchovává</td></tr>
 </table>
 <ul>
@@ -56,6 +60,7 @@
 <li>Reklamní identifikátor můžete resetovat nebo vypnout v nastavení telefonu (Android: Nastavení → Google → Reklamy; iOS: Nastavení → Soukromí → Sledování).</li>
 <li>Hlášení z aplikace odesílají informace <b>pouze tehdy, když je odešlete</b>. Pokud žádné neodešlete, nic se neodesílá.</li>
 <li>Funkce Přátelé odesílá informace <b>teprve poté, co ji sami zapnete v Nastavení → Přátelé</b>. Pokud ji nezapnete, nic se pro ni neodesílá. Stisknutím „Přestat používat Přátele“ se vaše informace o Přátelích na serveru smažou (oddíl 5).</li>
+<li>Funkce „Připomenutí po pauze“ odesílá informace <b>teprve poté, co ji sami zapnete v Nastavení → Oznámení → „Připomenutí po pauze“</b>. Pokud zapnete jen „Dostávat oznámení“, oznámení se pouze plánují uvnitř telefonu a na server se nic neodesílá.</li>
 </ul>
 
 <h2>5. Smazání</h2>
@@ -63,6 +68,7 @@
 <p>Hlášení odeslaná z aplikace můžete <b>smazat sami na obrazovce „Moje hlášení“ v aplikaci</b> (ta, která jsou ještě posuzována). Vyřízená hlášení obsahují odpověď a směnný kód, proto je nelze z obrazovky smazat; mažou se 1 rok po vyřízení. Pokud chcete jejich dřívější smazání, požádejte e-mailem.</p>
 
 <p><b>Přátelé.</b> Stisknutím Nastavení → Přátelé → <b>„Přestat používat Přátele“</b> se smažou informace funkce Přátelé z tabulky v oddíle 2 (přezdívka, vazby přátelství, pozvánkové odkazy, uspořádání knihkupectví, docházkové pozdravy, odměny k převzetí). Váš řádek v místnostech, do kterých jste vstoupili, zůstane bez jména jako „osoba, která odešla“, aby se nenarušila pořadí ostatních. Záznamy místností a záznamy hlášení se smažou po dobách uvedených v oddíle 2. Zrušením přátelství s někým se vazba s tímto přítelem smaže ihned. Pokud funkci neukončíte, ale 1 rok ji nepoužíváte, vaše přezdívka a vazby přátelství se smažou.</p>
+<p><b>Připomenutí po pauze.</b> Pokud v Nastavení → Oznámení vypnete „Připomenutí po pauze“ nebo „Dostávat oznámení“, token oznámení a data na serveru se smažou <b>okamžitě</b>. Pokud oznámení zablokujete v nastavení telefonu, smažou se při dalším otevření aplikace. I když je nevypnete, smažou se automaticky, pokud aplikaci neotevřete <b>60 dní</b>, a pokud aplikaci odinstalujete a token už nelze použít, smažou se při dalším odesílání. Ukončení používání funkce Přátelé informace funkce „Připomenutí po pauze“ nesmaže, protože jste ji zapnuli zvlášť — chcete-li je smazat také, vypněte i oznámení.</p>
 
 <h2>6. Vaše práva</h2>
 <ul>
@@ -71,11 +77,12 @@
 <li><b>Statistiky používání:</b> vypněte je v Nastavení nebo požádejte o smazání e-mailem.</li>
 <li><b>Hlášení z aplikace:</b> na obrazovce „Moje hlášení“ v aplikaci si zobrazíte, co jste odeslali, a ta, která jsou ještě posuzována, můžete sami smazat. U vyřízených hlášení požádejte o smazání e-mailem.</li>
 <li><b>Přátelé:</b> v aplikaci můžete zrušit přátelství, změnit přezdívku, opustit místnost nebo přestat Přátele používat (oddíl 5).</li>
+<li><b>Připomenutí po pauze:</b> můžete je kdykoli vypnout v nastavení aplikace a informace na serveru se okamžitě smažou (oddíl 5).</li>
 <li>E-mailem můžete požádat o přístup, opravu nebo pozastavení zpracování. Odpovíme do 10 dnů.</li>
 </ul>
 
 <h2>7. Děti</h2>
-<p>Samotnou hru lze hrát v jakémkoli věku. Funkce, které <b>odesílají text nebo záznamy přes internet</b> (například hlášení z aplikace a Přátelé), jsou však omezeny na uživatele <b>ve věku 14 let a starší.</b></p>
+<p>Samotnou hru lze hrát v jakémkoli věku. Funkce, které <b>odesílají text nebo záznamy přes internet</b> (například hlášení z aplikace, Přátelé a „Připomenutí po pauze“), jsou však omezeny na uživatele <b>ve věku 14 let a starší.</b></p>
 <p>Při prvním pokusu o použití takové funkce se aplikace <b>jednou zeptá na rok vašeho narození.</b> Tato odpověď se <b>ukládá pouze v daném zařízení a nikam se neodesílá.</b> Pokud je vám méně než 14 let, vypne se pouze tato funkce a můžete hrát dál.</p>
 <p>Důvodem je, že článek 22-2 korejského zákona o ochraně osobních údajů vyžaduje souhlas zákonného zástupce před zpracováním osobních údajů dětí mladších 14 let. Aby Provozovatel nemusel shromažďovat kontaktní údaje zákonného zástupce ani údaje o kartě, rozhodl se <b>údaje nezpracovávat, místo aby o souhlas žádal.</b></p>
 <p>Protože aplikace obsahuje reklamy a statistiky používání, je v obchodech deklarována jako určená pro věk 13 let a více.</p>
@@ -85,12 +92,12 @@
 <p>Pokud se domníváte, že nám dítě mladší 13 let odeslalo osobní údaje (například v hlášení z aplikace nebo v e-mailu), napište na <a href="mailto:soaruskr@gmail.com">soaruskr@gmail.com</a> a my je smažeme.</p>
 
 <h2>8. Bezpečnostní opatření</h2>
-<p>Aplikace si přes internet vyměňuje reklamy, statistiky používání, dotazy na nejnovější verzi a nová data slov a texty v aplikaci, hlášení z aplikace a data funkce Přátelé. Všechny využívají šifrovaná připojení (HTTPS).</p>
-<p>Statistiky používání, hlášení z aplikace a informace funkce Přátelé se uchovávají v Google Firebase a lze je zobrazit <b>pouze prostřednictvím účtu Provozovatele.</b> Aplikace nemůže úložiště přímo číst ani do něj zapisovat; dostane se k němu pouze prostřednictvím serveru Provozovatele.</p>
+<p>Aplikace si přes internet vyměňuje reklamy, statistiky používání, dotazy na nejnovější verzi a nová data slov a texty v aplikaci, hlášení z aplikace, data funkce Přátelé a data funkce „Připomenutí po pauze“. Všechny využívají šifrovaná připojení (HTTPS).</p>
+<p>Statistiky používání, hlášení z aplikace, informace funkce Přátelé a informace funkce „Připomenutí po pauze“ se uchovávají v Google Firebase a lze je zobrazit <b>pouze prostřednictvím účtu Provozovatele.</b> Aplikace nemůže úložiště přímo číst ani do něj zapisovat; dostane se k němu pouze prostřednictvím serveru Provozovatele.</p>
 
 <h2>9. Nástroje automatického shromažďování</h2>
 <p>V aplikaci používá reklamní SDK reklamní identifikátor a statistické SDK ID instance aplikace (oddíly 2 a 4).</p>
-<p>Pokud používáte hlášení z aplikace, vytvoří se a v aplikaci uloží <b>náhodné číslo</b> identifikující zařízení. Používá se pouze k odesílání hlášení, přijímání odpovědí a používání funkce Přátelé. Soubory cookie se nepoužívají.</p>
+<p>Pokud používáte hlášení z aplikace, vytvoří se a v aplikaci uloží <b>náhodné číslo</b> identifikující zařízení. Používá se pouze k odesílání hlášení, přijímání odpovědí, používání funkce Přátelé a odesílání připomenutí po pauze. Pokud tuto funkci zapnete, použije se také <b>token oznámení</b> vytvořený společností Google nebo Apple (oddíl 2). Soubory cookie se nepoužívají.</p>
 <p>Při odeslání hlášení nebo používání funkce Přátelé se záznam serveru o požadavku (IP adresa připojení, typ zařízení a aplikace) uchovává v protokolech Google Cloud. Tento záznam uchovává Google a po 7 dnech se automaticky smaže. Natmalnyang do tohoto protokolu samostatně nezapisuje jména ani čísla.</p>
 
 <h2>10. Pověřenec pro ochranu osobních údajů</h2>
@@ -111,6 +118,7 @@
 <li>Statistiky používání (Firebase Analytics): váš souhlas. Jsou vypnuty, dokud nezapnete Nastavení → „Odesílat statistiky používání“, a můžete je kdykoli znovu vypnout.</li>
 <li>Hlášení z aplikace: plnění služby, o kterou jste požádali — přečtení vašeho hlášení a odpověď (čl. 6 odst. 1 písm. b)); vedení jednodenního počtu transformovaných IP adres k zabránění spamu: náš oprávněný zájem na zachování použitelnosti schránky pro hlášení (čl. 6 odst. 1 písm. f)).</li>
 <li>Přátelé: poskytování služby, kterou jste sami zapnuli — navazování přátelství, vyhodnocování a pořadí místností přátel, návštěvy (čl. 6 odst. 1 písm. b)). Vedení záznamu o přijetí podmínek a identifikace nevhodných jmen nebo výzdob: náš oprávněný zájem na bezpečnosti služby (čl. 6 odst. 1 písm. f)).</li>
+<li>Připomenutí po pauze: souhlas. Funkce je vypnutá, dokud ji sami nezapnete v Nastavení → Oznámení → „Připomenutí po pauze“, a po vypnutí se informace okamžitě smažou (čl. 6 odst. 1 písm. a)).</li>
 <li>E-maily s dotazy: odpověď vám (čl. 6 odst. 1 písm. b)).</li>
 <li>Nákupy: zpracovává Google Play nebo App Store podle vlastních podmínek.</li>
 <li>Zjišťování nejnovější verze a nových dat slov a textů v aplikaci (oddíl 2): na server Google se dostane pouze vaše IP adresa kvůli připojení; Provozovatel žádný záznam neuchovává.</li>
